@@ -6,6 +6,7 @@
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="Papa Surprise"
+        android:icon="@drawable/ic_launcher"
         android:allowBackup="false">
 
         <activity
